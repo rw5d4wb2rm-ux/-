@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Drift</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark"></span> NEON DRIFT</div>
+      <button id="soundButton" class="icon-button" aria-label="Выключить звук">♪</button>
+    </header>
+
+    <section class="arena">
+      <canvas id="game" width="960" height="600" aria-label="Игровое поле"></canvas>
+
+      <div id="hud" class="hud">
+        <div class="stat"><span>СЧЁТ</span><strong id="score">0000</strong></div>
+        <div class="stat"><span>РЕКОРД</span><strong id="best">0000</strong></div>
+        <div class="lives" id="lives" aria-label="Жизни"></div>
+      </div>
+
+      <div id="overlay" class="overlay">
+        <div class="panel">
+          <p id="eyebrow" class="eyebrow">СЕКТОР 01</p>
+          <h1 id="title">NEON<br><em>DRIFT</em></h1>
+          <p id="message" class="message">Увернись от красных преград<br>и собери энергию</p>
+          <button id="startButton" class="start-button"><span>СТАРТ</span><b>↗</b></button>
+          <p class="controls">WASD / СТРЕЛКИ <i></i> ДВОЙНОЙ ПРОПУСК</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
